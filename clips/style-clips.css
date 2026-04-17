@@ -1,0 +1,111 @@
+:root {
+    --bg-color: #0f0f13;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --accent: #ff4757;
+    --text: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header & Search */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--card-bg);
+}
+
+.back-btn {
+    text-decoration: none;
+    color: var(--text);
+    background: var(--card-bg);
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.back-btn:hover { background: var(--accent); }
+
+#searchInput {
+    background: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: white;
+    width: 250px;
+}
+
+/* Categories */
+.categories {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.cat-btn {
+    background: var(--card-bg);
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.cat-btn.active { background: var(--accent); }
+
+/* Grid */
+.clips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.clip-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.clip-card:hover { transform: translateY(-5px); }
+
+.clip-preview {
+    width: 100%;
+    height: 180px;
+    background: #000;
+    object-fit: cover;
+}
+
+.clip-info {
+    padding: 15px;
+}
+
+.download-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    padding: 10px 0;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .main-header { flex-direction: column; gap: 15px; }
+    #searchInput { width: 100%; }
+}

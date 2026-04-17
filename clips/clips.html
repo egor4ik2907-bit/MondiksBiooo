@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Clips Archive</title>
+    <link rel="stylesheet" href="style-clips.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="back-btn">← Главная</a>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Поиск нарезок...">
+        </div>
+    </header>
+
+    <nav class="categories">
+        <button class="cat-btn active" data-category="all">Все</button>
+        <button class="cat-btn" data-category="action">Экшен</button>
+        <button class="cat-btn" data-category="romance">Романтика</button>
+        <button class="cat-btn" data-category="sad">Грустное</button>
+    </nav>
+
+    <main class="clips-grid" id="clipsGrid">
+        </main>
+
+    <script src="script-clips.js"></script>
+</body>
+</html>
